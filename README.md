@@ -1,5 +1,7 @@
 # movie-theatre
 
+A movie browsing API with endpoints for popular movies, details, genres, and search.
+
 ## Endpoints
 
 ### 1. GET /
